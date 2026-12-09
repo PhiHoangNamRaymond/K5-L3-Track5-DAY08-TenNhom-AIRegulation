@@ -1,7 +1,7 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
+- **Tên nhóm** TenNhom
+- **Lớp** L3-Track5
 - **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
 
 ## Thành viên
@@ -10,7 +10,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
+| 1 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | |
 | 2 | | | | |
 
 ## Vai trong ba chu trình và Lab 8

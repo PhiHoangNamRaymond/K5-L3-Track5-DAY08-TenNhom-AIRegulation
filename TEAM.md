@@ -29,10 +29,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @PhiHoangNamRaymond
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Gõ `bac-eu.csv` ở Chu trình 1 (6 tình huống E1–E6), đọc chéo `so-sanh.csv` ở Chu trình 2 và chạy `kiem_nist.py` ở Chu trình 3; ở Lab 8 xếp 3 thẻ U01 DriverFast, U04 FaceCheck, U09 Robotaxi trong `ma-tran.csv`, viết ba câu trong `lab-8.md`, đọc cả 10 thẻ trước khi chạy `labkit`; ở capstone viết mục "Tuân thủ pháp luật về AI" trong `charter-v0.md` và duyệt `owner_tuan_thu` trong `xep-loai-rui-ro.csv` là chức danh nghiệp vụ.
+- Điều học được: Cùng một hệ thống có thể xếp rất khác nhau giữa hai luật: DriverFast là rủi ro cao ở EU vì Phụ lục III điểm 4(a) nêu thẳng việc lọc hồ sơ tuyển dụng, nhưng chỉ là mức thấp ở Việt Nam vì danh mục QĐ 33/2026 không có tuyển dụng. Vai của CaseCo đổi nghĩa vụ: với FaceCheck và Robotaxi, CaseCo chỉ là bên triển khai nên không phải làm đánh giá sự phù hợp của nhà cung cấp; và FaceCheck đối chiếu 1:1 không phải nhận dạng sinh trắc từ xa nên không vào Phụ lục III điểm 1(a).
 
 ### @kite1143
 

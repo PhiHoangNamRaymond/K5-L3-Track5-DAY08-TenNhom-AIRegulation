@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | Chu trình 1 (Người gõ `bac-eu.csv`), Chu trình 2 (Người đọc), Chu trình 3 (Người chạy), Lab 8 (U01, U04, U09, gõ `ma-tran.csv`, `lab-8.md`), Capstone (mục Ngày 8 trong `charter-v0.md`, duyệt bảng xếp loại) |
 | 2 | hoducmanhtemperature | Hồ Đức Mạnh | 2A202603609 | Chu trình 1 (Người chạy), Chu trình 2 (`so-sanh.csv`), Lab 8 (U03, U06, U08, U10, ca biên U06), Capstone (A07–A11) |
-| 3 | kite1143 | | | Chu trình 2 (Người chạy), Chu trình 3 (Người gõ `nist.csv`), Lab 8 (U02, U05, U07, ca biên SafeScore), Capstone (A01–A06) |
+| 3 | kite1143 | Nguyễn Tuấn Kiệt | 2A202603417 | Chu trình 1 (Người đọc), Chu trình 2 (Người chạy), Chu trình 3 (Người gõ `nist.csv`), Lab 8 (U02, U05, U07, ca biên SafeScore), Capstone (A01–A06) |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -33,3 +33,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @kite1143
+
+- Việc đã làm: Đối chiếu 6 tình huống Chu trình 1, kiểm tra Chu trình 2, xếp 8 hoạt động vào NIST AI RMF (`nist.csv`), hoàn thiện 3 thẻ Lab 8 (`U02, U05, U07`) kèm lập luận ca biên SafeScore (`tranh-luan.md`), đọc chéo 3 thẻ của Nam, và xếp loại rủi ro Capstone `A01–A06` (`xep-loai-rui-ro.csv`).
+- Điều học được: Cách phân biệt phạm vi áp dụng theo thị trường giữa EU AI Act và Luật Trí tuệ nhân tạo 134/2025/QH15, lý do cùng một hệ thống (như SafeScore hay MoodCam) có bậc rủi ro rất khác nhau giữa hai luật, và vai trò bắt buộc của chức danh nghiệp vụ làm `owner_tuan_thu`.

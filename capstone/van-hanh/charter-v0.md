@@ -81,12 +81,8 @@
 
 ## Tuân thủ pháp luật về AI
 
-Điền ở Ngày 8.
-
-> Thay dòng "Điền ở Ngày 8." bằng các ý dưới đây, mỗi ý một gạch đầu dòng, không để lại "…":
->
-> - Thị trường CaseCo hoạt động và luật về AI áp dụng ở mỗi nơi (Luật 134/2025; EU AI Act nếu có hệ thống dùng ở EU): <...>
-> - Số hệ thống rủi ro cao theo từng luật, và hệ thống nào hai luật xếp khác nhau: <link capstone/khung-ai/xep-loai-rui-ro.csv>
-> - Ai trong CaseCo tự phân loại hệ thống trước khi đưa vào sử dụng, và ai ký hồ sơ phân loại: <...>
-> - Ba nghĩa vụ ưu tiên nhất và hạn hoàn thành (ví dụ trước 2/12/2027 cho hệ thống thuộc Phụ lục III): <...>
-> - Khung quản lý dùng để tổ chức việc tuân thủ (NIST AI RMF, ISO/IEC 42001) và lý do chọn: <...>
+- Thị trường và luật áp dụng: CaseCo hoạt động ở Việt Nam, và một số hệ thống dùng ở EU (Ba Lan, hãng taxi ở Berlin). Ở Việt Nam áp dụng Luật Trí tuệ nhân tạo 134/2025/QH15, Nghị định 142/2026 và Quyết định 33/2026; hệ thống có đầu ra dùng ở EU còn chịu EU AI Act (Quy định 2024/1689, đã sửa bởi Digital Omnibus 2026/1744).
+- Số hệ thống rủi ro cao: theo EU AI Act có 3 trên 7 hệ thống AI (A05 Phát hiện gian lận, A08 SafeScore, A10 DriverFast; đều theo Phụ lục III điểm 4); theo luật Việt Nam là 0, vì danh mục QĐ 33/2026 không có tuyển dụng và quản lý người lao động. Ba hệ thống này là chỗ hai luật xếp khác nhau (EU CAO, VN THAP). Chi tiết: [capstone/khung-ai/xep-loai-rui-ro.csv](../khung-ai/xep-loai-rui-ro.csv).
+- Phân loại và ký hồ sơ (đề xuất, chờ Ngày 9 xác nhận): chủ sở hữu nghiệp vụ ghi trong cột `owner_tuan_thu` của bảng xếp loại tự phân loại hệ thống của mình trước khi đưa vào sử dụng; Giám đốc Pháp chế và Tuân thủ ký hồ sơ phân loại và phụ trách thông báo qua Cổng một cửa của Bộ Khoa học và Công nghệ.
+- Ba nghĩa vụ ưu tiên: (1) gắn nhãn Trợ lý AI cho Chatbot hỗ trợ khách (A06, EU Điều 50(1), VN-MB), hạn trong bảng là 2026-07 nên đã quá hạn và cần làm ngay; (2) quản trị dữ liệu và kiểm tra thiên lệch (EU-DG) cho DriverFast và SafeScore (A10, A08), hạn 2027-11; (3) chỉ định đại diện được ủy quyền tại EU (EU-AR) và đánh giá sự phù hợp (EU-CA) cho ba hệ thống rủi ro cao, trước 2/12/2027 theo mốc Phụ lục III.
+- Khung quản lý: dùng NIST AI RMF (Govern, Map, Measure, Manage) để tổ chức việc tuân thủ, vì nó chia việc theo chức năng nên mỗi owner nghiệp vụ biết phần mình; ISO/IEC 42001 là hệ thống quản lý có thể chứng nhận, cân nhắc khi cần chứng minh với đối tác và cơ quan quản lý.

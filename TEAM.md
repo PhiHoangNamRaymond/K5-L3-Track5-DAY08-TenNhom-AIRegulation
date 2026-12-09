@@ -10,9 +10,9 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | |
+| 1 | PhiHoangNamRaymond | Phí Hoàng Nam | 2A202603435 | Chu trình 1 (Người gõ `bac-eu.csv`), Chu trình 2 (Người đọc), Chu trình 3 (Người chạy), Lab 8 (U01, U04, U09, gõ `ma-tran.csv`, `lab-8.md`), Capstone (mục Ngày 8 trong `charter-v0.md`, duyệt bảng xếp loại) |
 | 2 | hoducmanhtemperature | Hồ Đức Mạnh | 2A202603609 | Chu trình 1 (Người chạy), Chu trình 2 (`so-sanh.csv`), Lab 8 (U03, U06, U08, U10, ca biên U06), Capstone (A07–A11) |
-| 3 | | | | |
+| 3 | kite1143 | | | Chu trình 2 (Người chạy), Chu trình 3 (Người gõ `nist.csv`), Lab 8 (U02, U05, U07, ca biên SafeScore), Capstone (A01–A06) |
 
 ## Vai trong ba chu trình và Lab 8
 
@@ -20,10 +20,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | PhiHoangNamRaymond | Kiệt | hoducmanhtemperature |
-| Chu trình 2 · Luật AI Việt Nam | hoducmanhtemperature | PhiHoangNamRaymond | Kiệt |
-| Chu trình 3 · NIST AI RMF | Kiệt | hoducmanhtemperature | PhiHoangNamRaymond |
-| Lab 8 | PhiHoangNamRaymond | Kiệt | hoducmanhtemperature |
+| Chu trình 1 · EU AI Act | PhiHoangNamRaymond | kite1143 | hoducmanhtemperature |
+| Chu trình 2 · Luật AI Việt Nam | hoducmanhtemperature | PhiHoangNamRaymond | kite1143 |
+| Chu trình 3 · NIST AI RMF | kite1143 | hoducmanhtemperature | PhiHoangNamRaymond |
+| Lab 8 | PhiHoangNamRaymond | kite1143 | hoducmanhtemperature |
 
 ## INDIVIDUAL
 

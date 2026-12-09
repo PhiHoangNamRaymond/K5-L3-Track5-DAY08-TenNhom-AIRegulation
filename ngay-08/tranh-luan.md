@@ -15,10 +15,10 @@
 
 ## U06 · Phát hiện gian lận: có phải rủi ro cao theo EU AI Act không?
 
-**Lập luận xếp rủi ro cao:** …
+**Lập luận xếp rủi ro cao:** Theo Phụ lục III điểm 4(b) EU AI Act, hệ thống AI dùng để "giám sát và đánh giá hiệu suất, hành vi của người lao động" hoặc ra quyết định ảnh hưởng đến điều kiện làm việc và chấm dứt quan hệ lao động là rủi ro cao. Trong U06, mô hình không chỉ cảnh báo gian lận thanh toán mà còn tự động khóa tài khoản tài xế và tạm giữ tiền cuốc suốt 7 ngày, trực tiếp cắt nguồn thu nhập và quyền nhận việc của tài xế tại EU (thuộc phạm vi Điều 2). Ngoài ra, vì mô hình chấm điểm bất thường dựa trên hồ sơ hành vi của từng tài xế (profiling), ngoại lệ "không gây rủi ro đáng kể" tại Điều 6(3) không thể áp dụng.
 
-**Lập luận không xếp rủi ro cao:** …
+**Lập luận không xếp rủi ro cao:** Phụ lục III điểm 5(b) quy định rõ ngoại lệ loại trừ các "hệ thống dùng để phát hiện gian lận tài chính" khỏi nhóm đánh giá khả năng tín dụng rủi ro cao. Nếu tại thị trường EU nơi CaseCo triển khai, tài xế đối tác được phân loại là nhà cung cấp dịch vụ độc lập (không phải "người lao động" trong phạm vi điểm 4(b)), và việc giữ tiền 7 ngày chỉ là biện pháp bảo toàn giao dịch chống gian lận tài chính chờ nhân viên xác minh, thì hệ thống không thuộc Phụ lục III và rơi vào bậc rủi ro tối thiểu (`TOI_THIEU`).
 
-**Kết luận của nhóm:** …
+**Kết luận của nhóm:** Xếp **Rủi ro cao (`CAO`)** theo phương án thận trọng đối với thị trường EU, dựa trên hai giả định: (1) pháp luật lao động/nền tảng tại EU có thể bảo vệ tài xế app tương đương "người lao động" dưới Phụ lục III điểm 4(b); và (2) hành động tự động khóa tài khoản kèm giữ tiền 7 ngày vượt ra ngoài phạm vi phát hiện gian lận tài chính thuần túy và có yếu tố lập hồ sơ cá nhân nên không hưởng ngoại lệ Điều 6(3). Đồng thời yêu cầu chuyển cơ chế khóa cứng tự động 7 ngày sang con người xem xét trong 24 giờ trước khi triển khai tại EU.
 
-**Câu hỏi cần Pháp chế trả lời:** …
+**Câu hỏi cần Pháp chế trả lời:** (1) Theo pháp luật lao động tại thị trường EU nơi CaseCo hoạt động và Chỉ thị Lao động Nền tảng EU, tài xế ứng dụng CaseCo có thuộc đối tượng "người lao động" của Phụ lục III điểm 4(b) EU AI Act không? (2) Ngoại lệ "hệ thống phát hiện gian lận tài chính" ở Phụ lục III điểm 5(b) có miễn trừ được bậc rủi ro cao khi hệ thống đồng thời tự động khóa tài khoản làm việc và giữ tiền tài xế 7 ngày không, hay CaseCo cần tách riêng mô hình cảnh báo gian lận thanh toán khỏi quyết định khóa tài khoản do con người thực hiện?
